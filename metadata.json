@@ -1,0 +1,6 @@
+{
+  "name": "Wildberries Clone",
+  "description": "A fully functional, high-fidelity clone of the Wildberries marketplace based on exported Stitch assets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
